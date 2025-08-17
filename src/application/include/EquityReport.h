@@ -1,0 +1,18 @@
+#ifndef EQUITYREPORT_H
+#define EQUITYREPORT_H
+#include "Report.h"
+#include <time.h>
+
+#define T EquityReport
+
+typedef struct Report T;
+
+struct Report_entry {
+  double equity;
+  time_t timestamp;
+};
+
+T equityReport_constructor(char *report_name);
+
+#undef T
+#endif
